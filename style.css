@@ -1,0 +1,93 @@
+body {
+    background-color: white;
+    background-image: url('abila.jpg');
+    background-size: cover;
+    background-repeat: no-repeat; 
+    background-position: center;
+    text-align: center;
+}
+
+#main_content {
+    display: grid;
+    grid-template-areas:
+        'header header header header header'
+        'navigation content content content content'
+        'navigation content content content content'
+        'footer footer footer footer footer';
+}
+
+#header {
+    grid-area: header;
+    text-align: center;
+}
+
+#navigation {
+    text-align: center;
+    grid-area: navigation;
+    color: black;
+}
+
+#navigation a {
+    color:  black;
+    text-align: center;
+}
+
+#content {
+    grid-area: content;
+    text-align: center;
+    
+}
+
+#footer {
+    grid-area: footer;
+    text-align: center;
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;  
+}
+
+#footer a {
+    text-align: center ;
+    color: black;
+}
+
+#footer_content {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+     
+}
+#footer {
+    grid-area: footer;
+    text-align: center;
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;  
+}
+
+#footer a {
+    text-align: center ;
+    color: black;
+}
+
+#footer_text {
+    text-align: center; 
+    background-color: black;
+     
+}
+
+#footer_text a {
+    text-align: center;
+    color: black;
+}
+
+#content_text {
+    text-align: center;
+}
+
+img {
+    float: right;
+    padding-right: 300px;
+    padding-top: 10px;
+    text-align: center;
+}

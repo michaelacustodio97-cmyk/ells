@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CUSTODIO</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+    <div id="main_content">
+         <div id="header">
+           <h1> ELLA'S WEBSITE <i class="fa-solid fa-crown"></i> </h1>
+        </div>
+        <div id="navigation">
+
+        </div>
+        <div id="footer">
+        <div><a href="https://www.facebook.com/"><i class="fa-brands fa-facebook"></i>Facebook</a></div><br>
+        <div><a href="https://www.Instagram.com/explore"><i class="fa-brands fa-instagram"></i>Instagram</a></div><br>
+        <div><a href="https://accounts.google.com/v3/signin/identifier?ds"><i class="fa-brands fa-tiktok"></i>Tiktok</a></div><br> 
+     </div>
+    </div>
+    <script>
+       
+        const navItems = [
+            { href: "Home.html", icon: "fa-solid fa-house", text: "Home" },
+            { href: "Contact.html", icon: "fa-solid fa-phone", text: "Contact" },
+            { href: "About.html", icon: "fa-solid fa-address-card", text: "About us" },
+            { href: "Help.html", icon: "fa-solid fa-handshake-angle", text: "Help Page" },
+            { href: "Exit.html", icon: "fa-jelly-fill fa-regular fa-xmark", text: "Exit Point" }
+        ];
+
+        
+        const navContainer = document.getElementById('navigation');
+
+        
+        navItems.forEach(item => {
+            const div = document.createElement('div');
+            const link = document.createElement('a');
+            link.href = item.href;
+            link.innerHTML = `<i class="${item.icon}"></i> ${item.text}`;
+            
+           
+            if (item.text === "Home") {
+                link.classList.add('home-link');
+            } else {
+                link.classList.add('other-link');
+            }
+            
+            div.appendChild(link);
+            navContainer.appendChild(div);
+        });
+    </script>
+</body>
+</html>
